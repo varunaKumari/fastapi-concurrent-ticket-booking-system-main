@@ -1,0 +1,2 @@
+-- Optional SQL seed (prefer: python seed_data.py)
+-- Run after tables exist: psql -U booking_user -d booking_db -f scripts/seed.sql
